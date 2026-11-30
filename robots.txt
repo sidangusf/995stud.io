@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://995stud.io/sitemap.xml
+Sitemap: https://995stud.io/manifest/sitemap.xml
+Sitemap: https://995stud.io/nothing-worse/sitemap.xml
+Sitemap: https://995stud.io/one-million-secrets/sitemap.xml
